@@ -1,6 +1,6 @@
 # Peta modul dan spesifikasi PCI ERP
 
-Lima kategori memuat 20 modul, 174 submenu dan 1046 definisi field inti. Jumlah field dihitung per submenu sehingga field seperti SKU dan nomor dokumen dihitung kembali saat dipakai dalam konteks lain. Field tambahan produk, tarif bertingkat, metadata dan kendali sistem dijelaskan tersendiri.
+Lima kategori memuat 20 modul, 174 submenu dan 1052 definisi field inti. Jumlah field dihitung per submenu sehingga field seperti SKU dan nomor dokumen dihitung kembali saat dipakai dalam konteks lain. Field tambahan produk, tarif bertingkat, metadata dan kendali sistem dijelaskan tersendiri.
 
 [Model bisnis dan keputusan PCI](BISNIS.md) · [Arsitektur full stack](FULL-STACK.md) · [Buka prototipe](../web/index.html)
 
@@ -8,7 +8,7 @@ Lima kategori memuat 20 modul, 174 submenu dan 1046 definisi field inti. Jumlah 
 
 | Modul | Kelompok menu | Submenu | Field inti |
 |---|---|---:|---:|
-| [02 · Katalog & Harga](modul/02-katalog-harga.md) | Data produk, Aturan harga, Pengendalian | 12 | 75 |
+| [02 · Katalog & Harga](modul/02-katalog-harga.md) | Data produk, Aturan harga, Pengendalian | 12 | 81 |
 | [03 · CRM & Pelanggan](modul/03-crm-pelanggan.md) | Pelanggan, Penjualan, Layanan, Pengendalian | 12 | 72 |
 | [04 · Penjualan & Omnichannel](modul/04-penjualan-omnichannel.md) | Pesanan, Kanal & penagihan, Operasi omnichannel | 11 | 67 |
 | [19 · Marketing & Multi-Brand](modul/19-marketing-multi-brand.md) | Brand & konten, Kampanye, Pengembangan brand | 8 | 47 |

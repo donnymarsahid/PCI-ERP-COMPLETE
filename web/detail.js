@@ -2,21 +2,7 @@ let edit = null,
   editPath = '',
   priceInputs = { qty: 10, discount: 0 };
 const calcKeys = {
-  '2/9': [
-    'Kebutuhan media',
-    (f) => {
-      const across = Math.floor(+f['Lebar media cm'] / +f['Lebar desain cm']);
-      if (!across || !(+f['Tinggi desain cm'] > 0)) return 'Periksa ukuran desain dan media';
-      const meters = domain.roll_length(
-        +f['Lebar media cm'],
-        +f['Lebar desain cm'],
-        +f['Tinggi desain cm'],
-        0,
-        +f['Jumlah desain'],
-      );
-      return `${num(meters)} meter · ${rp(meters * +f['Tarif per meter'])}`;
-    },
-  ],
+  '2/9': ['Harga cetak', (f) => printSummary(f)],
   '2/10': [
     'Total sebelum pajak',
     (f) => rp(+f.Jumlah * +f['Harga satuan'] * (1 - +f.Diskon / 100) + +f.Tambahan),

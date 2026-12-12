@@ -221,21 +221,27 @@ Total sebelum pajak = jumlah × harga terpilih × (1 − diskon/100) + biaya tam
 
 ## 09 · Kalkulator Cetak
 
-**Aturan harga.** Hitung kebutuhan meter efektif dan tarif untuk ukuran desain. [Buka layar](../../web/index.html#/2/9)
+**Aturan harga.** Hitung harga cetak dari ukuran, jumlah, mesin digital atau ofset, kertas, bahan dan finishing. [Buka layar](../../web/index.html#/2/9)
 
 **Alur status** Draf → Dihitung → Disimpan  
-**Aturan bisnis yang dirancang** Susun desain dalam lebar media efektif dan bulatkan baris ke atas.
+**Aturan bisnis yang dirancang** Ukuran cetak ditambah 0,6 cm dan lembar cetak 1,4 cm. Mesin digital dan ofset dibandingkan, total termurah dipakai. Margin dihitung sebelum finishing.
 
 | Field | Fungsi | Tipe / satuan | Pengisian | Contoh atau pilihan |
 |---|---|---|---|---|
-| Teknik | Menentukan teknik yang berlaku pada kalkulator cetak. Pilih satu nilai dari daftar. | Pilihan | Wajib | DTF / UV DTF |
-| Lebar desain cm | Besaran lebar desain cm untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 20 |
-| Tinggi desain cm | Besaran tinggi desain cm untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 30 |
-| Lebar media cm | Besaran lebar media cm untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 60 |
-| Jumlah desain | Besaran jumlah desain untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 10 |
-| Tarif per meter | Nilai tarif per meter dalam rupiah pada catatan ini. Gunakan dasar satuan atau periode dokumen. | Rp | Wajib | 25000 |
+| Jenis formula | Menentukan jenis formula yang berlaku pada kalkulator cetak. Pilih satu nilai dari daftar. | Pilihan | Wajib | Design/Offset / Indoor/Outdoor / Produk jadi |
+| Produk | Mencatat produk yang dipakai kalkulator cetak saat data ditinjau dan diteruskan. | Teks | Wajib | Brosur A4 |
+| Panjang cm | Besaran panjang cm untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 29.7 |
+| Lebar cm | Besaran lebar cm untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 21 |
+| Jumlah | Besaran jumlah untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 500 |
+| Sisi cetak | Menentukan sisi cetak yang berlaku pada kalkulator cetak. Pilih satu nilai dari daftar. | Pilihan | Wajib | 1 sisi / 2 sisi |
+| Kategori kertas | Menentukan kategori kertas yang berlaku pada kalkulator cetak. Pilih satu nilai dari daftar. | Pilihan | Wajib | Art Paper 150 gsm / Art Carton 260 gsm / HVS 80 gsm |
+| Bahan | Menentukan bahan yang berlaku pada kalkulator cetak. Pilih satu nilai dari daftar. | Pilihan | Wajib | Flexi China 280 gsm / Flexi Korea 440 gsm / Albatros |
+| Finishing | Menentukan finishing yang berlaku pada kalkulator cetak. Pilih satu nilai dari daftar. | Pilihan | Wajib | Tanpa finishing / Laminasi doff / Lipat / Laminasi doff + lipat |
+| Nilai lipat cm | Besaran nilai lipat cm untuk kalkulator cetak. Satuan mengikuti nama field atau satuan dokumen. | Angka ≥ 0 | Wajib | 0 |
+| Margin | Persentase margin pada skala 0–100 untuk pemeriksaan atau perhitungan menu ini. | % | Wajib | 20 |
+| Harga satuan produk jadi | Nilai harga satuan produk jadi dalam rupiah pada catatan ini. Gunakan dasar satuan atau periode dokumen. | Rp | Wajib | 0 |
 
-**Hasil perhitungan interaktif** Kebutuhan media. Nilai diperbarui saat field sumber berubah.
+**Hasil perhitungan interaktif** Harga cetak. Nilai diperbarui saat field sumber berubah.
 
 <a id="menu-10"></a>
 

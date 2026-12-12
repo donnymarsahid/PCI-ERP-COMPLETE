@@ -212,6 +212,8 @@ Object.assign(calcKeys, {
 function appSpecific(key, tab, r) {
   if (key === '2/1' && tab === 'Informasi')
     return `<section class="panel"><div class="section-head"><h2>Dokumen produk</h2>${r.status === 'Aktif' ? btn('productStatus', 'Arsipkan produk', 'btn quiet') : ''}</div><label class="field"><span>Lampirkan foto atau panduan PDF (maks. 350 KB per berkas)</span><input id="productFile" type="file" accept="image/png,image/jpeg,application/pdf"></label><div class="attachments">${(r.files || []).map((v, i) => `<div>${v.type.startsWith('image/') ? `<img alt="${esc(v.name)}" src="${esc(v.url)}">` : icon('file')}<a download="${esc(v.name)}" href="${esc(v.url)}">${esc(v.name)}</a>${btn('removeFile', '×', 'close', `data-i="${i}" aria-label="Lepas berkas"`)}</div>`).join('')}</div></section>`;
+  if (key === '2/9' && tab === 'Informasi')
+    return `<section class="panel"><h2>Rincian kalkulasi</h2><div id="printBreakdown">${printBreakdown(r.fields)}</div></section>${printMasterPane()}`;
   if (key === '2/12' && tab === 'Informasi')
     return `<section class="panel"><h2>Katalog produk</h2>${btn('import', 'Impor CSV ke Produk & Jasa', 'btn accent')}</section>`;
   if (key === '20/8' && tab === 'Informasi') {

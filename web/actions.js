@@ -101,6 +101,7 @@ function updateInput(e) {
       ? Number(el.value)
       : el.value;
   if ($('#derived')) $('#derived').textContent = calcKeys[ctx.key][1](edit.fields);
+  if ($('#printBreakdown')) $('#printBreakdown').innerHTML = printBreakdown(edit.fields);
   if ($('#simulation')) calculate();
   if ($('#saveState') && !el.id.startsWith('sim-'))
     $('#saveState').textContent = 'Perubahan belum disimpan';
