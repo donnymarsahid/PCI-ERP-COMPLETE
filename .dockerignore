@@ -1,0 +1,9 @@
+.git
+target
+data
+docs
+tools
+*.zip
+PCI ERP.html
+.env
+.env.*

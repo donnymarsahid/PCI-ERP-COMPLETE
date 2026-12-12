@@ -1,0 +1,12 @@
+/target/
+/data/
+
+# Distribusi lokal yang dapat dibuat ulang dari source.
+/PCI ERP.html
+/PCI ERP - Paket Developer.zip
+/PCI ERP - Source GitHub.zip
+
+# Konfigurasi lokal.
+.env
+.env.*
+!.env.example

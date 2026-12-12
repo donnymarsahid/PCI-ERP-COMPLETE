@@ -1,0 +1,9 @@
+services:
+  workspace:
+    build: .
+    ports:
+      - "127.0.0.1:4317:4317"
+    volumes:
+      - pci_demo_data:/app/data
+volumes:
+  pci_demo_data:
